@@ -1,0 +1,427 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #8486ff; -webkit-text-stroke: #8486ff}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fc7dd1; -webkit-text-stroke: #fc7dd1}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fed611; -webkit-text-stroke: #fed611}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #53d160; -webkit-text-stroke: #53d160}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #ffffff; -webkit-text-stroke: #ffffff}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #626262; -webkit-text-stroke: #626262}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #ffffff; -webkit-text-stroke: #ffffff; min-height: 16.0px}
+    span.s1 {font-kerning: none; background-color: #101010}
+    span.s2 {font-kerning: none; color: #ffffff; background-color: #101010; -webkit-text-stroke: 0px #ffffff}
+    span.s3 {font-kerning: none; color: #626262; background-color: #101010; -webkit-text-stroke: 0px #626262}
+    span.s4 {font-kerning: none; color: #fed611; background-color: #101010; -webkit-text-stroke: 0px #fed611}
+    span.s5 {font-kerning: none; color: #53d160; background-color: #101010; -webkit-text-stroke: 0px #53d160}
+    span.s6 {font-kerning: none; color: #fc7dd1; background-color: #101010; -webkit-text-stroke: 0px #fc7dd1}
+    span.s7 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s1">html</span><span class="s2"> </span><span class="s4">lang</span><span class="s3">=</span><span class="s5">"ca"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s2"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s2"> </span><span class="s4">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s2"> </span><span class="s4">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s1">Planificador Mensual d'Horaris</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Tailwind CSS --&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- React i ReactDOM --&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react@18/umd/react.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react-dom@18/umd/react-dom.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Babel per compilar JSX en viu --&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/@babel/standalone/babel.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Lucide Icons per a les icones dels torns --&gt;</span></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/lucide@latest"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">/* Optimització de barres de desplaçament de la taula */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">.custom-scrollbar::-webkit-scrollbar</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s4">height:</span><span class="s2"> </span><span class="s5">8px</span><span class="s3">;</span><span class="s2"> </span><span class="s4">width:</span><span class="s2"> </span><span class="s5">8px</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">.custom-scrollbar::-webkit-scrollbar-thumb</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s4">background:</span><span class="s2"> </span><span class="s5">#cbd5e1</span><span class="s3">;</span><span class="s2"> </span><span class="s4">border-radius:</span><span class="s2"> </span><span class="s5">4px</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">.custom-scrollbar::-webkit-scrollbar-track</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s4">background:</span><span class="s2"> </span><span class="s5">#f1f5f9</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s3">&lt;</span><span class="s6">body</span><span class="s2"> </span><span class="s4">class</span><span class="s3">=</span><span class="s1">"bg-slate-50 text-slate-800 font-sans antialiased"</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s2"> </span><span class="s4">id</span><span class="s3">=</span><span class="s1">"root"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p4"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">type</span><span class="s3">=</span><span class="s1">"text/babel"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const { useState, useEffect, useRef } = React;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>// Configuració i estils dels torns</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const SHIFTS = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>M: { id: 'M', label: 'Matí', bg: 'bg-blue-50 text-blue-700 border-blue-200', activeBg: 'hover:bg-blue-100', icon: 'sun', badge: 'bg-blue-600' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>T: { id: 'T', label: 'Tarda', bg: 'bg-amber-50 text-amber-700 border-amber-200', activeBg: 'hover:bg-amber-100', icon: 'sunset', badge: 'bg-amber-500' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>P: { id: 'P', label: 'Partit', bg: 'bg-emerald-50 text-emerald-700 border-emerald-200', activeBg: 'hover:bg-emerald-100', icon: 'clock', badge: 'bg-emerald-600' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>F: { id: 'F', label: 'Festa', bg: 'bg-red-50 text-red-600 border-red-200', activeBg: 'hover:bg-red-100', icon: 'home', badge: 'bg-red-500' }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>// Treballadors simulats amb avatars de Unsplash</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const WORKERS = [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 1, name: 'Anna Puig', role: 'Coordinadora', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&amp;auto=format&amp;fit=crop&amp;q=80' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 2, name: 'Marc Vila', role: 'Especialista', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&amp;auto=format&amp;fit=crop&amp;q=80' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 3, name: 'Laura Soler', role: 'Tècnica', avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&amp;auto=format&amp;fit=crop&amp;q=80' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 4, name: 'Pol Ferrer', role: 'Atenció al client', avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&amp;auto=format&amp;fit=crop&amp;q=80' },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 5, name: 'Marta Rius', role: 'Suport', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&amp;auto=format&amp;fit=crop&amp;q=80' }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>// Component d'Icones dinàmiques</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const ShiftIcon = ({ name, className = "w-4 h-4" }) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>useEffect(() =&gt; { if (window.lucide) window.lucide.createIcons(); }, [name]);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>return &lt;i data-lucide={name} className={className}&gt;&lt;/i&gt;;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const App = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Canviat a mes 5 (Juny en l'objecte Date de JS, ja que va de 0 a 11) de l'any 2026</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [currentDate, setCurrentDate] = useState(new Date(2026, 5));<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [schedule, setSchedule] = useState({});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [activeDropdown, setActiveDropdown] = useState(null); // { workerId, day }</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Estats d'autenticació per a l'inici de sessió</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [isAuthenticated, setIsAuthenticated] = useState(false);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [isAdmin, setIsAdmin] = useState(false);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [password, setPassword] = useState('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const [error, setError] = useState('');</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const dropdownRef = useRef(null);</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const year = currentDate.getFullYear();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const month = currentDate.getMonth();</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const daysInMonth = new Date(year, month + 1, 0).getDate();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const daysArray = Array.from({ length: daysInMonth }, (_, i) =&gt; i + 1);</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Generar dades aleatòries inicials en canviar de mes si no existeixen</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>useEffect(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const monthKey = `${year}-${month}`;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (!schedule[monthKey]) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>const monthData = {};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>WORKERS.forEach(worker =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>monthData[worker.id] = {};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>daysArray.forEach(day =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const shiftsKeys = Object.keys(SHIFTS);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>// Més probabilitat de Matí/Tarda que Partit/Festa per fer-ho realista</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>const randomShift = shiftsKeys[Math.floor(Math.random() * shiftsKeys.length)];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>monthData[worker.id][day] = randomShift;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setSchedule(prev =&gt; ({ ...prev, [monthKey]: monthData }));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, [currentDate]);</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Tancar el menú desplegable en fer clic a fora</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>useEffect(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const handleOutsideClick = (event) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>if (dropdownRef.current &amp;&amp; !dropdownRef.current.contains(event.target)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>setActiveDropdown(null);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>document.addEventListener('mousedown', handleOutsideClick);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>return () =&gt; document.removeEventListener('mousedown', handleOutsideClick);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, []);</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const currentMonthData = schedule[`${year}-${month}`] || {};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handlePrevMonth = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setActiveDropdown(null);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setCurrentDate(new Date(year, month - 1, 1));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleNextMonth = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setActiveDropdown(null);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setCurrentDate(new Date(year, month + 1, 1));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const getDayOfWeekName = (day) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const date = new Date(year, month, day);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const daysName = ['dg', 'dl', 'dt', 'dc', 'dj', 'dv', 'ds'];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>return daysName[date.getDay()];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const isWeekend = (day) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const date = new Date(year, month, day);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const dayOfWeek = date.getDay();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>return dayOfWeek === 0 || dayOfWeek === 6;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const updateShift = (workerId, day, shiftId) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (!isAdmin) return; // Protecció extra de seguretat</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const monthKey = `${year}-${month}`;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setSchedule(prev =&gt; ({</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>...prev,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>[monthKey]: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>...prev[monthKey],</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>[workerId]: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>...prev[monthKey][workerId],</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>[day]: shiftId</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setActiveDropdown(null);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Calcular el total de torns d'un treballador</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const calculateTotals = (workerId) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>const totals = { M: 0, T: 0, P: 0, F: 0 };</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (currentMonthData[workerId]) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>Object.values(currentMonthData[workerId]).forEach(shiftId =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>if (totals[shiftId] !== undefined) totals[shiftId]++;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>});</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>return totals;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleCellClick = (workerId, day, isDropdownOpen) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (isAdmin) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setActiveDropdown(isDropdownOpen ? null : { workerId, day });</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleLogin = (e) =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>e.preventDefault();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>if (password === '0000') {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setIsAdmin(true);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setIsAuthenticated(true);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setError('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} else if (password === '1234') {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setIsAdmin(false);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setIsAuthenticated(true);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setError('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>setError('Contrasenya incorrecta.');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>const handleLogout = () =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setIsAuthenticated(false);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setIsAdmin(false);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setPassword('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>setError('');</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>// Mostrar pantalla de login si no s'ha iniciat sessió</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>if (!isAuthenticated) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="min-h-screen flex items-center justify-center p-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="bg-white p-8 rounded-2xl shadow-xl border border-slate-200 w-full max-w-md"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="flex justify-center mb-6"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-indigo-50 rounded-2xl"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ShiftIcon name="lock" className="w-8 h-8 text-indigo-600" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h2 className="text-2xl font-bold text-center text-slate-800 mb-2"&gt;Accés al Taulell&lt;/h2&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="text-center text-slate-500 mb-6 text-sm"&gt;Introdueix la teva contrasenya per entrar-hi&lt;/p&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;form onSubmit={handleLogin} className="space-y-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;input<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>type="password"<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>value={password}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>onChange={(e) =&gt; setPassword(e.target.value)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>placeholder="Contrasenya..."<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition text-center text-xl tracking-[0.5em]"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>/&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>{error &amp;&amp; &lt;p className="text-red-500 text-sm font-medium text-center"&gt;{error}&lt;/p&gt;}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button type="submit" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl transition duration-200 shadow-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>Entrar</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/form&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="container mx-auto px-2 py-6 md:p-8 max-w-[1600px]"&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{/* BARRA SUPERIOR D'ADMINISTRACIÓ I SESSIÓ */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="bg-slate-800 text-slate-100 rounded-2xl p-4 shadow-sm mb-6 flex items-center justify-between gap-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="flex items-center gap-2"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;ShiftIcon name={isAdmin ? "shield-check" : "eye"} className={`w-5 h-5 ${isAdmin ? 'text-green-400' : 'text-blue-400'}`} /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span className="font-semibold text-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>Sessió Activa: &lt;span className={isAdmin ? 'text-green-400' : 'text-blue-400'}&gt;{isAdmin ? 'Administrador (Edició)' : 'Treballador (Només Lectura)'}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onClick={handleLogout} className="flex items-center gap-2 bg-slate-700 hover:bg-slate-600 py-2 px-4 rounded-xl border border-slate-600 transition text-sm font-medium text-white shadow-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;ShiftIcon name="log-out" className="w-4 h-4" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>Sortir</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{/* CAPÇALERA DE CALENDARI */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="flex items-center gap-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-3 bg-indigo-50 text-indigo-600 rounded-xl"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;ShiftIcon name="calendar-days" className="w-6 h-6 text-indigo-600" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h1 className="text-xl sm:text-2xl font-bold text-slate-900"&gt;Planificació de Torns&lt;/h1&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-slate-500 capitalize font-medium"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>{currentDate.toLocaleString('ca-ES', { month: 'long', year: 'numeric' })}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="flex items-center gap-2 bg-slate-100 p-1.5 rounded-xl border border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onClick={handlePrevMonth} className="p-2 hover:bg-white rounded-lg text-slate-600 hover:text-slate-950 transition shadow-none hover:shadow-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;ShiftIcon name="chevron-left" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span className="px-4 text-sm font-semibold text-slate-700 min-w-[140px] text-center capitalize"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>{currentDate.toLocaleString('ca-ES', { month: 'short', year: 'numeric' })}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onClick={handleNextMonth} className="p-2 hover:bg-white rounded-lg text-slate-600 hover:text-slate-950 transition shadow-none hover:shadow-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;ShiftIcon name="chevron-right" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{/* LLEGENDA */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 mb-6 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="flex flex-wrap items-center gap-3 sm:gap-4"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span className="text-slate-400 font-medium mr-1"&gt;Torns:&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{Object.values(SHIFTS).map(s =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div key={s.id} className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full border ${s.bg}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ShiftIcon name={s.icon} className="w-3.5 h-3.5" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span className="font-semibold"&gt;{s.label}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>))}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="text-slate-400 italic flex items-center gap-1.5"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>{isAdmin ? (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;&gt;&lt;ShiftIcon name="info" className="w-4 h-4 text-indigo-500" /&gt; Mode actiu: Fes clic a qualsevol cel·la per modificar el torn.&lt;/&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>) : (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;&gt;&lt;ShiftIcon name="lock" className="w-4 h-4 text-slate-400" /&gt; Mode lectura: Demana a l'administrador per fer canvis.&lt;/&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{/* TAULELL / CALENDARI */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="overflow-x-auto custom-scrollbar"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;table className="w-full border-collapse table-fixed"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;thead&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;tr className="bg-slate-50/70 border-b border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>{/* Columna de l'empleat fixada a l'esquerra */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;th className="sticky left-0 z-20 bg-slate-50 w-[240px] min-w-[240px] p-4 text-left font-semibold text-slate-600 text-sm shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] border-r border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>Treballador</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/th&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                                        </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>{/* Dies del mes */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>{daysArray.map(day =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>const weekend = isWeekend(day);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;th key={day} className={`w-[52px] min-w-[52px] p-2 text-center border-r border-slate-100 last:border-r-0 ${weekend ? 'bg-orange-50/60' : ''}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;div className="flex flex-col items-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;span className={`text-[10px] font-bold uppercase tracking-wider ${weekend ? 'text-orange-500' : 'text-slate-400'}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{getDayOfWeekName(day)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;span className={`text-sm font-extrabold mt-0.5 ${weekend ? 'text-orange-700' : 'text-slate-700'}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{day}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/th&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>})}</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>{/* Columna resum fixada a la dreta */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;th className="sticky right-0 z-20 bg-slate-50 w-[180px] min-w-[180px] p-4 text-center font-semibold text-slate-600 text-sm shadow-[-2px_0_5px_-2px_rgba(0,0,0,0.05)] border-l border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>Resum Mensual</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/th&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/tr&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/thead&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;tbody className="divide-y divide-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>{WORKERS.map(worker =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>const totals = calculateTotals(worker.id);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;tr key={worker.id} className="hover:bg-slate-50/50 transition"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>{/* Dades Empleat */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;td className="sticky left-0 z-10 bg-white hover:bg-slate-50 p-4 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] border-r border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;div className="flex items-center gap-3"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;img src={worker.avatar} alt={worker.name} className="w-10 h-10 rounded-full object-cover border border-slate-200 ring-2 ring-slate-100" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;div className="leading-tight"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;div className="font-bold text-slate-800 text-sm whitespace-nowrap"&gt;{worker.name}&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;div className="text-xs text-slate-400 whitespace-nowrap"&gt;{worker.role}&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/td&gt;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>{/* Cel·les de torns */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>{daysArray.map(day =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>const shiftId = currentMonthData[worker.id]?.[day];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>const shift = SHIFTS[shiftId];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>const weekend = isWeekend(day);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>const isDropdownOpen = activeDropdown?.workerId === worker.id &amp;&amp; activeDropdown?.day === day;</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>return (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;td key={day} className={`p-1.5 text-center border-r border-slate-100 last:border-r-0 relative ${weekend ? 'bg-orange-50/20' : ''}`}&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{shift ? (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;button<span class="Apple-converted-space"> </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>onClick={() =&gt; handleCellClick(worker.id, day, isDropdownOpen)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>className={`w-9 h-9 mx-auto rounded-xl flex flex-col items-center justify-center border transition-all duration-200 font-bold text-xs ${shift.bg} ${isAdmin ? `${shift.activeBg} focus:outline-none focus:ring-2 focus:ring-indigo-400 shadow-sm hover:scale-105 cursor-pointer` : 'cursor-default opacity-90'}`}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>disabled={!isAdmin}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>&lt;ShiftIcon name={shift.icon} className="w-3.5 h-3.5 mb-0.5 opacity-90" /&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>&lt;span&gt;{shiftId}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>) : (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;div className="w-9 h-9 mx-auto bg-slate-50 border border-dashed border-slate-200 rounded-xl animate-pulse"&gt;&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>)}</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{/* DROPDOWN MENU - Només visible per Admin */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>{isAdmin &amp;&amp; isDropdownOpen &amp;&amp; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;div ref={dropdownRef} className="absolute top-12 left-1/2 -translate-x-1/2 z-30 bg-white rounded-xl shadow-xl border border-slate-200 p-1.5 flex flex-col gap-1 min-w-[110px]"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>&lt;div className="text-[10px] text-slate-400 font-bold px-2 py-0.5 border-b border-slate-100 text-left"&gt;Dia {day}&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>{Object.values(SHIFTS).map(s =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                        </span>&lt;button</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                            </span>key={s.id}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                            </span>onClick={() =&gt; updateShift(worker.id, day, s.id)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                            </span>className="flex items-center gap-2 w-full text-left px-2 py-1.5 text-xs font-semibold rounded-lg hover:bg-slate-100 text-slate-700 transition"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                        </span>&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                            </span>&lt;span className={`w-2 h-2 rounded-full ${s.badge}`}&gt;&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                            </span>{s.label} ({s.id})</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                        </span>&lt;/button&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                    </span>))}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>)}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>&lt;/td&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>})}</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>{/* Columna Resum */}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;td className="sticky right-0 z-10 bg-white p-3 shadow-[-2px_0_5px_-2px_rgba(0,0,0,0.05)] border-l border-slate-200"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;div className="flex gap-1.5 justify-center items-center"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>{Object.entries(totals).map(([id, val]) =&gt; (</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;div key={id} className="flex flex-col items-center bg-slate-50 border border-slate-200 rounded-lg px-2 py-1 min-w-[34px] shadow-2xs"&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;span className="text-[10px] font-bold text-slate-400"&gt;{id}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                                </span>&lt;span className="text-xs font-black text-slate-700"&gt;{val}&lt;/span&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                            </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                        </span>))}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;/td&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;/tr&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                        </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                    </span>})}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/tbody&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/table&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s7"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>const root = ReactDOM.createRoot(document.getElementById('root'));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>root.render(&lt;App /&gt;);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+</body>
+</html>
